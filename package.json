@@ -1,0 +1,47 @@
+{
+  "name": "portcheck",
+  "version": "1.0.0",
+  "description": "CLI tool to diagnose port conflicts and find what's running on your machine",
+  "license": "MIT",
+  "author": "AFS Agentics",
+  "type": "module",
+  "bin": {
+    "portcheck": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "npm run build",
+    "portcheck": "node dist/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "port",
+    "scan",
+    "network",
+    "diagnostics",
+    "cli"
+  ],
+  "files": [
+    "dist/"
+  ]
+}
